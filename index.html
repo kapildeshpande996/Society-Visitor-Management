@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Society Visitor Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard" id="dashboardSection">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <h2>Society Portal</h2>
+
+            <nav>
+
+                <a href="#dashboardSection">Dashboard</a>
+                <a href="#visitorSection">Visitors</a>
+                <a href="#historySection">History</a>
+
+            </nav>
+
+        </aside>
+
+        <!-- Main Content -->
+
+        <main class="main-content">
+
+            <header class="header">
+
+                <h1>Dashboard</h1>
+                <p>Admin Panel</p>
+
+            </header>
+
+            <!-- Statistics -->
+
+            <section class="stats">
+
+                <div class="card">
+
+                    <h3>Total Visitors</h3>
+                    <p id="totalVisitors">0</p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Currently Inside</h3>
+                    <p id="currentlyInside">0</p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Today's Entries</h3>
+                    <p id="todayEntries">0</p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Today's Exits</h3>
+                    <p id="todayExits">0</p>
+                    
+                </div>
+
+            </section>
+
+            <!--Visitor Form Section-->
+
+            <section class="visitor-section" id="visitorSection">
+
+                <h2>Register New Visitor</h2>
+
+                <!-- Visitor Form Layout -->
+
+                <form id="visitorForm">
+
+                    <div class="form-group">
+
+                        <label for="visitorName">Visitor Name</label>
+                        <input type="text" id="visitorName" required>
+                        
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="mobile">Mobile Number</label>
+                        <input type="tel" id="mobile" required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="flatNumber">Flat Number</label>
+                        <input type="text" id="flatNumber" required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="purpose">Purouse of Visit</label>
+
+                        <select id="purpose" required>
+
+                            <option value="">Select Purpose</option>
+                            <option value="Personal Visit">Personal Visit</option>
+                            <option value="Delivery">Delivery</option>
+                            <option value="Maintenance">Maintenance</option>
+                            <option value="Other">Other</option>
+
+                        </select>
+                        
+                    </div>
+
+                    <button type="submit">Check IN Visitor</button>
+
+
+                </form>
+
+
+                <div id="visitorsList"></div>   
+
+                <h2>Currently Inside Visitors</h2>
+
+                <div id="insideVisitorsList"></div>
+
+            </section>
+
+
+            <!-- Visitor History Section -->
+
+            <section class="history-section" id="historySection">
+
+                <h2>Visitor History</h2>
+
+                <div id="historyList"></div>
+            </section>
+
+        </main>
+
+    </div>
+
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
